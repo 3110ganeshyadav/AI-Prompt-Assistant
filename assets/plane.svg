@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 174" fill="none">
+  <defs>
+    <linearGradient id="wing" x1="100" y1="33" x2="160" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c7ecff"/><stop offset=".42" stop-color="#96c5ff"/><stop offset="1" stop-color="#5695ff"/>
+    </linearGradient>
+    <linearGradient id="base" x1="146" y1="86" x2="212" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#426bff"/><stop offset=".7" stop-color="#234bf1"/><stop offset="1" stop-color="#1838c4"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="123" y1="89" x2="210" y2="25" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2044d4"/><stop offset=".67" stop-color="#3f85ff"/><stop offset="1" stop-color="#91bcff"/>
+    </linearGradient>
+    <linearGradient id="right" x1="198" y1="25" x2="163" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85bcff"/><stop offset=".61" stop-color="#477efe"/><stop offset="1" stop-color="#2551f9"/>
+    </linearGradient>
+    <radialGradient id="haze"><stop stop-color="#7196ff" stop-opacity=".22"/><stop offset="1" stop-color="#82adff" stop-opacity="0"/></radialGradient>
+    <path id="star" d="M0-11C1.6-3 3-1.6 10 0C3 1.6 1.6 3 0 11C-1.6 3-3 1.6-10 0C-3-1.6-1.6-3 0-11"/>
+  </defs>
+  <ellipse cx="164" cy="141" rx="73" ry="12" fill="url(#haze)"/>
+  <path d="M16 111C46 119 41 149 71 143C97 139 96 113 80 117C63 121 86 151 121 116" stroke="#77a3ff" stroke-width="2.1" stroke-linecap="round" stroke-dasharray="4.4 6"/>
+  <g stroke-linejoin="round" stroke-width="2.4">
+    <path d="M87 63L216 19L125 84L87 67Q84 65 87 63Z" fill="url(#wing)" stroke="url(#wing)"/>
+    <path d="M124.3 83.5L216 19L138 121L135 122Z" fill="url(#fold)" stroke="url(#fold)"/>
+    <path d="M135.5 122L144 91L216 19L168 103Z" fill="url(#base)" stroke="url(#base)"/>
+    <path d="M145 91L216 19L189 127Q188 131 185 128Z" fill="url(#right)" stroke="url(#right)"/>
+  </g>
+  <path d="M88 64L215 19L124 83L214 20L145 91L188 129" stroke="#e2f1ff" stroke-width="1.35" stroke-linejoin="round" stroke-opacity=".87"/>
+  <path d="M145 91L135 121" stroke="#84bcff" stroke-width="1.5" stroke-linecap="round"/>
+  <use href="#star" transform="translate(86 28) scale(.86)" fill="#729bff"/>
+  <use href="#star" transform="translate(58 50) scale(.42)" fill="#abbeff"/>
+  <use href="#star" transform="translate(231 95) scale(1.04)" fill="#578aff"/>
+  <use href="#star" transform="translate(249 75) scale(.48)" fill="#b4c5ff"/>
+  <path d="M247 104l4 2m-5 17 10 5m-28-11 1.5 10" stroke="#a4c7ff" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="267" cy="51" r="3" fill="#b7ceff"/><circle cx="119" cy="29" r="2" fill="#94b8ff"/><circle cx="52" cy="83" r="3.5" fill="#c1d6ff"/>
+</svg>

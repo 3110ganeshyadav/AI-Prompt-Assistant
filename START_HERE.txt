@@ -1,0 +1,44 @@
+AI PROMPT ASSISTANT
+Community Service Project • Mini project
+
+OPEN THE APP ON WINDOWS
+
+Right-click the ZIP, choose Extract All, open the extracted folder and
+double-click index.html. Use a recent Chrome or Edge browser. Keep the
+folder together. You can build prompts and try the demo offline.
+
+GET YOUR FIRST AI ANSWER
+
+1. Type "Java lo inheritance ante enti?" in Prompt Builder.
+2. Click Generate prompt. Read the Generated tab.
+3. Click Generate answer. The active prompt goes directly to the model.
+4. If Enable AI appears, choose Download & generate. Qwen runs on the
+   device without an API key. Use Wi-Fi on a laptop for the first run.
+   The download is about 550 MB. Keep this tab open for the next question.
+5. Use Copy answer, the download icon or Review answer. Check the facts
+   against your textbook. Small AI models sometimes give incorrect answers.
+6. To test both versions, select View prompt, switch to Original and click
+   Generate answer again. Choose Compare answers to see both side by side.
+
+If the file opens but the model cannot load, try the hosted app or run
+"py local_ai.py" from this folder with Python 3.10 or later. See README.md.
+Model files are separate. Your browser may need to download them again.
+
+TELUGU QUICK GUIDE
+
+Question type chesi Generate prompt nokku. Vachina prompt okasari chadivi
+Generate answer nokku. First time model lekapothe Download & generate
+select chey. Malli copy chesi vere app lo paste cheyyalsina avasaram ledu.
+Offline example ani kanipisthe adi munduga rasina sample. Kotha AI answer
+kosam Use an AI model select chey. Important points textbook tho check chey.
+
+ONE-MINUTE DEMO WITHOUT INTERNET
+
+1. Click Try example and then Generate prompt.
+2. Click Answer options and choose Compare sample answers. Both examples
+   are prewritten. Tell the examiner this is the offline review demo.
+3. Response A has one example. The prompt asks for three. Leave Completeness
+   unchecked, enter a note asking for all three and click Create follow-up.
+
+Read VIVA.txt for an introduction and practice questions.
+Read README.md for the technical design, AI options and test commands.

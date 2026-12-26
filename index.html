@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f8fd">
+  <meta name="description" content="Build and refine AI prompts, use reusable templates and review responses side by side.">
+  <title>Prompt Builder · AI Prompt Assistant</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="engine.js"></script>
+  <script defer src="templates.js"></script>
+  <script defer src="icons.js"></script>
+  <script defer src="answers.js"></script>
+  <script defer src="offline.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header id="mobileBar"></header>
+  <div id="shade" data-action="closeNav" hidden></div>
+  <aside id="rail" aria-label="Sidebar"></aside>
+  <main id="main" tabindex="-1"></main>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript>Enable JavaScript to run AI Prompt Assistant.</noscript>
+</body>
+</html>

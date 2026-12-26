@@ -1,0 +1,103 @@
+AI PROMPT ASSISTANT
+A Practical Prompt Engineering Toolkit
+CSP mini project • Demo and viva guide
+
+30-SECOND INTRODUCTION
+
+AI Prompt Assistant helps students turn a short request into a clear AI prompt.
+The user chooses a role, task, audience, context, constraints and output
+format. The application builds the prompt, shows the original for comparison
+and runs the selected prompt through a model on the device. Students can
+compare both answers. For example, "Explain machine
+learning" becomes a request for a beginner-friendly explanation with three
+examples and a short summary. Students can check the answer and ask for
+corrections using a follow-up prompt.
+
+TELUGU EXPLANATION IN ENGLISH LETTERS
+
+Mana project peru AI Prompt Assistant. Students AI ni question adigetappudu
+vallaki elanti answer kavalo clear ga cheppadaniki ee tool help chestundi.
+Example ki "Explain machine learning" ani type chesi, role ga computer
+science tutor, audience ga beginners, format ga study notes select chestam.
+Moodu real-world examples kavali ani condition pedithe, app veetannitini
+kalipi oka clear prompt istundi. Generate answer nokkithe ade prompt tho
+model app lone answer istundi. Vachina answer lo oka example matrame
+unte, review chesi migilina rendu examples adagadaniki follow-up prompt
+create cheyyachu.
+
+VIVA QUESTIONS
+
+1. What problem does this project solve?
+   A short or vague request can leave out important details. The tool helps
+   the user specify the goal, audience, limits and expected answer.
+
+2. What is prompt engineering?
+   It is the practice of writing, testing and improving the instructions
+   given to a generative AI model.
+
+3. What are the main modules?
+   Prompt Builder, Improve Prompt, Prompt Templates and Response Review.
+   Bookmarks and History help users reuse their work.
+
+4. Which technologies are used?
+   HTML creates the page, CSS handles layout and JavaScript manages prompts
+   and browser storage. The optional Python server connects to local Ollama.
+
+5. How does the prompt builder work?
+   It validates the task and checks for keywords such as “compare” or
+   “debug”. It picks a suitable role and output format unless the user has
+   set them. It then assembles the instructions with the supplied context.
+
+6. What is the difference between a prompt and a response?
+   A prompt is the instruction we give the AI. The response is the answer
+   produced by the model.
+
+7. Did you train a language model?
+   No. The builder uses JavaScript rules. We use an existing model such as
+   Qwen2.5 to generate answers. The offline demo uses prewritten examples.
+
+8. Where is the project data stored?
+   Saved prompts and recent history use the browser's localStorage. Reviews
+   stay in memory until they are reset or the page is refreshed or closed.
+
+9. How do you measure response quality?
+   The user checks relevance, factual accuracy, clarity, completeness and
+   format. The tool counts checked items. It cannot verify facts by itself.
+
+10. Why compare the two sample answers?
+    The short answer includes one example. The refined answer shows the
+    learning process, three examples and a summary. The requested details
+    give the reviewer specific criteria to check.
+
+11. What is the community benefit?
+    Students and first-time AI users can practice asking specific questions
+    and checking answers without having to pay for an API or install a model.
+
+12. What are the limitations and future improvements?
+    English keyword rules may miss a user's intent. Users can choose the
+    task type manually. More language-specific rules and a larger collection
+    of tested educational templates could improve the tool.
+
+13. How does Generate answer work?
+    The app takes the prompt shown on the selected tab and passes it to
+    an available model. Qwen runs in a browser worker. The worker sends
+    text back in small pieces so the app can display the answer as it
+    arrives. We can stop a run and compare the results of two prompts.
+
+14. Does this use a ChatGPT subscription or an API key?
+    No. Qwen runs on the device after a separate download. Browser AI
+    and a local Ollama installation are other options. Users can also
+    paste prompts into ChatGPT themselves.
+
+15. How do I know which output is real?
+    The answer label shows the model name, Offline example or Extractive
+    summary. The summary selects sentences from the provided text.
+    A generated answer still needs a human fact check.
+
+DEMO TIP
+
+For a live demo, download the model on Wi-Fi before the presentation.
+Keep the tab open, try a short question and show the prompt, model name
+and answer. If internet or memory is limited, choose Try example, then
+Generate prompt, Answer options and Compare sample answers. Explain that
+both examples are prewritten. Verify claims before marking Accuracy.
