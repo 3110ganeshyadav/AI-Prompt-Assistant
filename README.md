@@ -4,6 +4,8 @@ Turn a short question into a structured prompt, compare two answers and decide w
 
 **Ganesh Yadav** · Prompt Engineering & ChatGPT · Community Service Project (mini project)
 
+[Open the live prompt builder](https://prompt-assistant-csp-7vx4.earlychutney512.chatgpt.site/) · [Run it offline](#run-without-installation)
+
 ![Prompt Builder turning a Java inheritance question into instructions for a computer science tutor](docs/demo.png)
 
 ## Try the example
