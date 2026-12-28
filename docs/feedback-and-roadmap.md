@@ -3,7 +3,7 @@
 This project is an early-stage offline prompt-building tool. Its goal is to help students formulate clear requests and review AI-generated answers, not replace their reasoning. The public demo and repository allow interested users to try it.
 
 ## Current priorities
-- Confirm an appropriate repository license and document third-party asset terms.
+- Keep the [MIT license](../LICENSE) and [third-party notices](../THIRD_PARTY_NOTICES.md) accurate as the project evolves.
 - Improve prompt conflict detection with small, reproducible examples.
 - Collect genuine feedback on English and transliterated Telugu prompt building.
 - Test keyboard navigation, smaller screens and offline use.

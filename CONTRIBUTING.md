@@ -11,7 +11,7 @@ Open a GitHub issue with the browser/OS, reproducible steps, expected result, ac
 ## Proposed changes
 Start with an issue or a clear explanation of a small, focused improvement. Keep the offline workflow operational, avoid mandatory services or API keys, preserve accessible keyboard interactions and provide regression tests for logic changes. Do not submit third-party material unless you are authorized to do so.
 
-The project license has not yet been finalized. Until it is, please limit participation to feedback and discussion; do not assume permission to redistribute or reuse the source.
+The original project code is available under the [MIT License](LICENSE). By submitting code, confirm you have the right to contribute it under that license. Keep applicable third-party notices intact, and document any new dependencies or assets and their licenses. See [Third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Validation
 Run the following commands from the repository root:

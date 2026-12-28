@@ -89,6 +89,12 @@ python -m unittest discover -s tests -v
 
 The first command checks prompt rules, templates, model selection, prompt transfer, offline answers and cancellation. The second sends requests through the Python handler in memory and uses simulated Ollama responses. These tests do not download models or make paid requests. Verify a live model separately on the computer that will run the demo.
 
+## License and contributions
+
+The project's original software and associated documentation are available under the [MIT License](LICENSE). You may use, modify and redistribute the original code under its terms, including retaining the required notices. Third-party fonts and optional external models or runtimes are not relicensed; see [third-party notices](THIRD_PARTY_NOTICES.md).
+
+This is an early-stage student project. Try the app, report reproducible problems, or propose a small improvement using the [contributing guide](CONTRIBUTING.md) and [feedback roadmap](docs/feedback-and-roadmap.md). Please do not share private prompts or credentials in issues.
+
 ## Official references
 
 - [Transformers.js installation](https://huggingface.co/docs/transformers.js/v3.8.1/en/installation)
