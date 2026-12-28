@@ -105,6 +105,10 @@ const Engine = (() => {
       if(f.language&&f.language!=='Auto'&&f.language!=='Custom'&&!f.language.toLowerCase().startsWith(language.toLowerCase()))
         warnings.push('The task and language setting request different languages.');
     }
+    // Explicit machine-readable output must not be mixed with a conflicting layout.
+    if(/\b(?:only (?:valid )?json|json only|nothing but json|only a json (?:object|array))\b/i.test(source)
+      && !['Auto','JSON'].includes(f.format))
+      warnings.push('The task requests JSON only, but the selected format is not JSON.');
     const lower=[],upper=[];
     for(const [,kind,count] of source.matchAll(/\b(at least|no more than|at most|under|exactly|minimum of|maximum of|in) (\d{1,6}) words?\b/gi)){
       if(/at least|minimum|exactly|^in$/i.test(kind))lower.push(Number(count));
