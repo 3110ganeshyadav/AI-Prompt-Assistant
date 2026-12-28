@@ -95,3 +95,13 @@ test('review follow-up targets only the open criteria and user notes',()=>{
   assert.match(prompt,/Give a real application/);
   assert.equal(Engine.followUp([true,true,true,true,true],''),'');
 });
+
+test('conflict checks flag JSON-only instructions with incompatible formatting', () => {
+  for (const task of ['Return only JSON.', 'Return valid JSON only.', 'Return only a JSON array.']) {
+    assert.ok(Engine.conflicts({task,format:'Table'}).some(w=>w.includes('JSON only')));
+    assert.ok(!Engine.conflicts({task,format:'JSON'}).some(w=>w.includes('JSON only')));
+    assert.ok(!Engine.conflicts({task,format:'Auto'}).some(w=>w.includes('JSON only')));
+  }
+  assert.ok(Engine.conflicts({task:'Return results', constraints:'Return only valid JSON.',format:'Bullet points'}).some(w=>w.includes('JSON only')));
+  assert.ok(!Engine.conflicts({task:'Explain the JSON format.',format:'Study notes'}).some(w=>w.includes('JSON only')));
+});
